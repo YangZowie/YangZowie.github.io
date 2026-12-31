@@ -58,14 +58,20 @@ details{margin-top:15px}summary{font-size:.95rem}
 .grid{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin-bottom:14px}
 .grid i{aspect-ratio:1;background:#e1e6ea}.grid .flag{background:#356795}.grid .bad{box-shadow:inset 0 0 0 3px #c26121}
 
-@media(max-width:580px){body{font-size:1rem}header{padding:28px 6%}header p{font-size:1rem}.mark{width:138px}nav{font-size:.89rem;gap:4vw}nav a[href="#education"]{display:none}section{padding:28px 0}figure{padding:15px}figure h3{font-size:1.15rem}.switch button{padding:4px 8px}.legend{gap:9px}figure svg text{font-size:19px}.grid{grid-template-columns:repeat(10,1fr)}}
+@media(max-width:580px){body{font-size:1rem}header{padding:28px 6%}header p{font-size:1rem}.mark{width:138px}nav{font-size:.89rem;gap:3.5vw}nav a[href="#contact"],nav a[href="#education"]{display:none}section{padding:28px 0}figure{padding:15px}figure h3{font-size:1.15rem}.switch button{padding:4px 8px}.legend{gap:9px}figure svg text{font-size:19px}.grid{grid-template-columns:repeat(10,1fr)}}
 @media print{header{background:white;color:black;padding:0}header p{color:black}nav,.mark,.social,details,figure{display:none}main,footer{width:100%}section,footer{padding:10px 0}body{font:10pt/1.35 Arial}article{break-inside:avoid}}
+.resume-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:15px}
+.resume-links a{display:inline-block;text-decoration:none;border:1px solid var(--green);padding:9px 17px;border-radius:6px;font-size:1rem}
+.resume-links a:first-child{background:var(--green);color:white}
+.resume-links a:hover{text-decoration:underline}
+@media(max-width:370px){nav{gap:3vw;font-size:.82rem}}
+@media print{#resume{display:none}}
 </style>
 <header><img class="mark" src="zowie-yang.png" alt="Zowie Yang" width="176" height="176" fetchpriority="high"><h1>Zowie Yang</h1>
 <p data-cn="多伦多大学士嘉堡校区 · 统计与数学">Statistics &amp; Mathematics · University of Toronto Scarborough</p>
 <div class="social"><a href="mailto:yangzowie123@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span data-cn="邮件联系">Email</span></a>
 <a href="https://github.com/YangZowie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6v12M18 6c0 10-12 3-12 12"/><circle cx="6" cy="4" r="2.5"/><circle cx="18" cy="4" r="2.5"/><circle cx="6" cy="20" r="2.5"/></svg>GitHub</a></div></header>
-<nav><a href="#about" data-cn="关于我">About</a><a href="#background" data-cn="经历">Experience</a><a href="#project" data-cn="项目">Projects</a><a href="#education" data-cn="教育">Education</a><a href="#contact" data-cn="联系">Contact</a><button id="lang" data-cn="EN">中文</button></nav>
+<nav><a href="#about" data-cn="关于我">About</a><a href="#background" data-cn="经历">Experience</a><a href="#project" data-cn="项目">Projects</a><a href="#education" data-cn="教育">Education</a><a href="#resume" data-cn="简历">Resume</a><a href="#contact" data-cn="联系">Contact</a><button id="lang" data-cn="EN">中文</button></nav>
 <main><section id="about"><h2 data-cn="关于我">About me</h2>
 <p data-cn="你好，我是 Zhengwei Yang，平时大家叫我 Zowie。我是多伦多大学士嘉堡校区统计与数学专业的大三学生，正在寻找加拿大 2027 年暑期数据分析或风险分析实习。">Hi, I’m Zhengwei Yang. I go by Zowie. I’m a third-year statistics and mathematics student at the University of Toronto Scarborough, seeking a summer 2027 internship in data or risk analysis in Canada.</p>
 <p data-cn="在中国银行上海分行实习时，我协助客户经理初审企业贷款申请材料。我也对家庭支出数据感兴趣，曾向 Lauren Jones 教授提交安省家庭支出的初步趋势图。">At Bank of China in Shanghai, I helped relationship managers review corporate loan applications. My interest in household spending also led me to submit preliminary charts on Ontario families’ expenses to Prof. Lauren Jones.</p>
@@ -92,6 +98,13 @@ details{margin-top:15px}summary{font-size:.95rem}
 <p data-cn="每个方块代表一个模拟账户，按风险评分从高到低排列。蓝色表示需复核，橙框表示发生违约。这里只演示决策逻辑，未使用真实客户数据或模型结果。">Each square is a simulated account, sorted by risk score. Blue means flagged for review. An orange outline marks a default. This illustration uses synthetic scores and outcomes, with no customer data or model results.</p></div></details></article>
 </div></section>
 <section id="education"><h2  data-cn="教育背景">Education</h2><div><article><h3  data-cn="多伦多大学士嘉堡校区">University of Toronto Scarborough</h3><small  data-cn="统计与数学荣誉理学学士在读 · 2024 年至今">Honours BSc in Statistics &amp; Mathematics · 2024 – Present</small><p  data-cn="相关课程包括回归分析、调查抽样、概率与随机过程。工作语言为英语与普通话。">Coursework includes regression analysis, survey sampling, probability and stochastic processes. I work in English and Mandarin.</p></article>
+</div></section>
+<section id="resume">
+<h2 data-cn="简历">Resume</h2>
+<small data-cn="数据与风险分析实习 · 英文 PDF · 1 页">Data &amp; risk analytics internships · English PDF · 1 page</small>
+<div class="resume-links">
+<a href="Zhengwei-Yang-Resume.pdf" target="_blank" rel="noopener" data-cn="在线查看简历">View resume</a>
+<a href="Zhengwei-Yang-Resume.pdf" download="Zhengwei-Yang-Resume.pdf" data-cn="下载 PDF">Download PDF</a>
 </div></section>
 </main><footer id="contact"><strong>Zhengwei “Zowie” Yang</strong><div><a href="mailto:yangzowie123@gmail.com">yangzowie123@gmail.com</a><a href="mailto:zhengwei.yang@mail.utoronto.ca">zhengwei.yang@mail.utoronto.ca</a></div></footer>
 <script>
